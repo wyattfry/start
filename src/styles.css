@@ -112,6 +112,11 @@
       font-size: .85rem;
       opacity: .85;
       line-height: 1.3;
+      display: -webkit-box;
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 3;
+      line-clamp: 3;
+      overflow: hidden;
     }
 
     footer {

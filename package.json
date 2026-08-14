@@ -3,9 +3,17 @@
   "version": "1.0.0",
   "description": "A Poki-style start page of edifying websites for kids.",
   "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wyattfry/start.git"
+  },
   "scripts": {
     "shots": "node src/shots.mjs",
-    "build": "node src/build.mjs"
+    "build": "node src/build.mjs",
+    "test": "node --test"
   },
   "license": "MIT"
 }

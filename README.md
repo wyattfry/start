@@ -31,6 +31,20 @@ Cloudflare Pages, or any static host.
    no CSS or HTML editing needed. Links without a screenshot fall back to an
    emoji tile.
 
+   The build validates `data/links.json` (required fields, well-formed URLs)
+   and fails with a clear error if two titles would collide on the same
+   `shots/<slug>.png` filename.
+
+## Tests
+
+```sh
+npm test
+```
+
+Runs unit tests (Node's built-in test runner, still zero dependencies) for
+the helpers in `src/lib.mjs`: slugging, flattening, link-data validation,
+duplicate-slug detection, and the badge-contrast color logic.
+
 ## Preview locally
 
 ```sh
@@ -40,8 +54,13 @@ python3 -m http.server   # then open http://localhost:8000
 
 ## Deploy
 
-`.github/workflows/pages.yml` builds and deploys to GitHub Pages on every push
-to `main`. Enable it once under **Settings → Pages → Source: GitHub Actions**.
+`.github/workflows/pages.yml` runs tests, builds, and deploys to GitHub Pages
+on every push to `main`. Enable it once under **Settings → Pages → Source:
+GitHub Actions**.
+
+`.github/workflows/ci.yml` runs the same tests + build (no deploy) on pull
+requests and pushes to other branches, so a broken `data/links.json` is
+caught before it reaches `main`.
 
 To use it as a browser home page: set this site's URL as your startup page,
 Home button, or first bookmark.
@@ -51,7 +70,8 @@ Home button, or first bookmark.
 - `data/links.json` — the content (the only file you normally edit)
 - `src/shots.mjs` — headless-Chrome screenshot capture
 - `src/build.mjs` — the build script
-- `src/lib.mjs` — shared helpers (slug, flatten)
+- `src/lib.mjs` — shared helpers (slug, flatten, validation, color/contrast)
 - `src/styles.css` — styling
+- `test/` — unit tests (`npm test`)
 - `shots/` — generated screenshots (committed)
 - `index.html` — generated output (do not edit by hand)
