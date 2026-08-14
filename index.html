@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Kids Start Page</title>
   <meta name="description" content="Kids Start Page" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Ctext%20y%3D%22.9em%22%20font-size%3D%2290%22%3E%F0%9F%8C%9F%3C%2Ftext%3E%3C%2Fsvg%3E" />
   <style>
     :root {
       --gap: 1.25rem;
@@ -120,6 +121,11 @@
       font-size: .85rem;
       opacity: .85;
       line-height: 1.3;
+      display: -webkit-box;
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 3;
+      line-clamp: 3;
+      overflow: hidden;
     }
 
     footer {
@@ -153,7 +159,7 @@
       </a>
       <a class="tile" href="https://www.bbc.co.uk/newsround" style="--bg:hsl(230 70% 90%);--fg:hsl(230 60% 26%);--accent:hsl(230 65% 52%)" title="Daily news explained for kids.">
         <span class="tile-shot" style="background-image:url('shots/bbc-newsround.png')"></span>
-        <span class="tile-badge" style="--bbg:hsl(79 65% 52%);--bfg:white;">📰 News &amp; Current Events</span>
+        <span class="tile-badge" style="--bbg:hsl(79 65% 52%);--bfg:black;">📰 News &amp; Current Events</span>
         <span class="tile-body">
           <span class="tile-title">🌍 BBC Newsround</span>
           <span class="tile-desc">Daily news explained for kids.</span>
@@ -169,7 +175,7 @@
       </a>
       <a class="tile" href="https://brush.ninja/" style="--bg:hsl(8 70% 90%);--fg:hsl(8 60% 26%);--accent:hsl(8 65% 52%)" title="Free, browser-based app for creating quick, animated GIFs and cartoons.">
         <span class="tile-shot" style="background-image:url('shots/brushninja.png')"></span>
-        <span class="tile-badge" style="--bbg:hsl(17 65% 52%);--bfg:white;">🎨 Art &amp; Creative Tools</span>
+        <span class="tile-badge" style="--bbg:hsl(17 65% 52%);--bfg:black;">🎨 Art &amp; Creative Tools</span>
         <span class="tile-body">
           <span class="tile-title">✏️ BrushNinja</span>
           <span class="tile-desc">Free, browser-based app for creating quick, animated GIFs and cartoons.</span>
@@ -177,7 +183,7 @@
       </a>
       <a class="tile" href="https://musiclab.chromeexperiments.com/" style="--bg:hsl(92 70% 90%);--fg:hsl(92 60% 26%);--accent:hsl(92 65% 52%)" title="Play with sound &amp; make music.">
         <span class="tile-shot" style="background-image:url('shots/chrome-music-lab.png')"></span>
-        <span class="tile-badge" style="--bbg:hsl(17 65% 52%);--bfg:white;">🎨 Art &amp; Creative Tools</span>
+        <span class="tile-badge" style="--bbg:hsl(17 65% 52%);--bfg:black;">🎨 Art &amp; Creative Tools</span>
         <span class="tile-body">
           <span class="tile-title">🎵 Chrome Music Lab</span>
           <span class="tile-desc">Play with sound &amp; make music.</span>
@@ -185,7 +191,7 @@
       </a>
       <a class="tile" href="https://code.org/" style="--bg:hsl(211 70% 90%);--fg:hsl(211 60% 26%);--accent:hsl(211 65% 52%)" title="Hour of Code &amp; free coding courses for all ages.">
         <span class="tile-shot" style="background-image:url('shots/code-org.png')"></span>
-        <span class="tile-badge" style="--bbg:hsl(296 65% 52%);--bfg:white;">💻 Coding &amp; Computers</span>
+        <span class="tile-badge" style="--bbg:hsl(296 65% 52%);--bfg:black;">💻 Coding &amp; Computers</span>
         <span class="tile-body">
           <span class="tile-title">👩‍💻 Code.org</span>
           <span class="tile-desc">Hour of Code &amp; free coding courses for all ages.</span>
@@ -201,7 +207,7 @@
       </a>
       <a class="tile" href="https://diy.org/" style="--bg:hsl(290 70% 90%);--fg:hsl(290 60% 26%);--accent:hsl(290 65% 52%)" title="Hands-on challenges &amp; skills to learn.">
         <span class="tile-shot" style="background-image:url('shots/diy-org.png')"></span>
-        <span class="tile-badge" style="--bbg:hsl(83 65% 52%);--bfg:white;">🌈 Activity Ideas</span>
+        <span class="tile-badge" style="--bbg:hsl(83 65% 52%);--bfg:black;">🌈 Activity Ideas</span>
         <span class="tile-body">
           <span class="tile-title">🔧 DIY.org</span>
           <span class="tile-desc">Hands-on challenges &amp; skills to learn.</span>
@@ -209,7 +215,7 @@
       </a>
       <a class="tile" href="https://www.dogonews.com/" style="--bg:hsl(248 70% 90%);--fg:hsl(248 60% 26%);--accent:hsl(248 65% 52%)" title="Kid-friendly news on science, world &amp; sports.">
         <span class="tile-shot" style="background-image:url('shots/dogo-news.png')"></span>
-        <span class="tile-badge" style="--bbg:hsl(79 65% 52%);--bfg:white;">📰 News &amp; Current Events</span>
+        <span class="tile-badge" style="--bbg:hsl(79 65% 52%);--bfg:black;">📰 News &amp; Current Events</span>
         <span class="tile-body">
           <span class="tile-title">🐶 DOGO News</span>
           <span class="tile-desc">Kid-friendly news on science, world &amp; sports.</span>
@@ -233,7 +239,7 @@
       </a>
       <a class="tile" href="https://www.funbrain.com/" style="--bg:hsl(63 70% 90%);--fg:hsl(63 60% 26%);--accent:hsl(63 65% 52%)" title="Educational games, books &amp; comics, Pre-K to 8.">
         <span class="tile-shot" style="background-image:url('shots/funbrain.png')"></span>
-        <span class="tile-badge" style="--bbg:hsl(158 65% 52%);--bfg:white;">📚 Learning</span>
+        <span class="tile-badge" style="--bbg:hsl(158 65% 52%);--bfg:black;">📚 Learning</span>
         <span class="tile-body">
           <span class="tile-title">🧠 Funbrain</span>
           <span class="tile-desc">Educational games, books &amp; comics, Pre-K to 8.</span>
@@ -273,7 +279,7 @@
       </a>
       <a class="tile" href="https://www.khanacademy.org/kids" style="--bg:hsl(159 70% 90%);--fg:hsl(159 60% 26%);--accent:hsl(159 65% 52%)" title="Reading, math &amp; social-emotional learning.">
         <span class="tile-shot" style="background-image:url('shots/khan-academy-kids.png')"></span>
-        <span class="tile-badge" style="--bbg:hsl(158 65% 52%);--bfg:white;">📚 Learning</span>
+        <span class="tile-badge" style="--bbg:hsl(158 65% 52%);--bfg:black;">📚 Learning</span>
         <span class="tile-body">
           <span class="tile-title">🌟 Khan Academy Kids</span>
           <span class="tile-desc">Reading, math &amp; social-emotional learning.</span>
@@ -281,7 +287,7 @@
       </a>
       <a class="tile" href="https://www.khanacademy.org/math" style="--bg:hsl(338 70% 90%);--fg:hsl(338 60% 26%);--accent:hsl(338 65% 52%)" title="Free lessons &amp; practice for every grade.">
         <span class="tile-shot" style="background-image:url('shots/khan-academy-math.png')"></span>
-        <span class="tile-badge" style="--bbg:hsl(64 65% 52%);--bfg:white;">🔢 Math</span>
+        <span class="tile-badge" style="--bbg:hsl(64 65% 52%);--bfg:black;">🔢 Math</span>
         <span class="tile-body">
           <span class="tile-title">➗ Khan Academy Math</span>
           <span class="tile-desc">Free lessons &amp; practice for every grade.</span>
@@ -289,7 +295,7 @@
       </a>
       <a class="tile" href="https://www.kodable.com/" style="--bg:hsl(74 70% 90%);--fg:hsl(74 60% 26%);--accent:hsl(74 65% 52%)" title="Coding basics through games for younger kids.">
         <span class="tile-shot" style="background-image:url('shots/kodable.png')"></span>
-        <span class="tile-badge" style="--bbg:hsl(296 65% 52%);--bfg:white;">💻 Coding &amp; Computers</span>
+        <span class="tile-badge" style="--bbg:hsl(296 65% 52%);--bfg:black;">💻 Coding &amp; Computers</span>
         <span class="tile-body">
           <span class="tile-title">🐾 Kodable</span>
           <span class="tile-desc">Coding basics through games for younger kids.</span>
@@ -297,7 +303,7 @@
       </a>
       <a class="tile" href="https://librivox.org/" style="--bg:hsl(291 70% 90%);--fg:hsl(291 60% 26%);--accent:hsl(291 65% 52%)" title="Free public-domain audiobooks.">
         <span class="tile-shot" style="background-image:url('shots/librivox.png')"></span>
-        <span class="tile-badge" style="--bbg:hsl(319 65% 52%);--bfg:white;">✍️ Story &amp; Writing</span>
+        <span class="tile-badge" style="--bbg:hsl(319 65% 52%);--bfg:black;">✍️ Story &amp; Writing</span>
         <span class="tile-body">
           <span class="tile-title">🎧 LibriVox</span>
           <span class="tile-desc">Free public-domain audiobooks.</span>
@@ -313,7 +319,7 @@
       </a>
       <a class="tile" href="https://www.mathplayground.com/" style="--bg:hsl(83 70% 90%);--fg:hsl(83 60% 26%);--accent:hsl(83 65% 52%)" title="Math games, logic puzzles &amp; word problems.">
         <span class="tile-shot" style="background-image:url('shots/math-playground.png')"></span>
-        <span class="tile-badge" style="--bbg:hsl(64 65% 52%);--bfg:white;">🔢 Math</span>
+        <span class="tile-badge" style="--bbg:hsl(64 65% 52%);--bfg:black;">🔢 Math</span>
         <span class="tile-body">
           <span class="tile-title">🎯 Math Playground</span>
           <span class="tile-desc">Math games, logic puzzles &amp; word problems.</span>
@@ -321,7 +327,7 @@
       </a>
       <a class="tile" href="https://www.nasa.gov/kidsclub/index.html" style="--bg:hsl(355 70% 90%);--fg:hsl(355 60% 26%);--accent:hsl(355 65% 52%)" title="Space games &amp; activities from NASA.">
         <span class="tile-shot" style="background-image:url('shots/nasa-kids-club.png')"></span>
-        <span class="tile-badge" style="--bbg:hsl(83 65% 52%);--bfg:white;">🌈 Activity Ideas</span>
+        <span class="tile-badge" style="--bbg:hsl(83 65% 52%);--bfg:black;">🌈 Activity Ideas</span>
         <span class="tile-body">
           <span class="tile-title">🚀 NASA Kids' Club</span>
           <span class="tile-desc">Space games &amp; activities from NASA.</span>
@@ -337,7 +343,7 @@
       </a>
       <a class="tile" href="https://opentoonz.github.io/e/index.html" style="--bg:hsl(54 70% 90%);--fg:hsl(54 60% 26%);--accent:hsl(54 65% 52%)" title="Highly professional, free, and open-source software used in top animation studios.">
         <span class="tile-shot" style="background-image:url('shots/opentoonz.png')"></span>
-        <span class="tile-badge" style="--bbg:hsl(17 65% 52%);--bfg:white;">🎨 Art &amp; Creative Tools</span>
+        <span class="tile-badge" style="--bbg:hsl(17 65% 52%);--bfg:black;">🎨 Art &amp; Creative Tools</span>
         <span class="tile-body">
           <span class="tile-title">🎬 OpenToonz</span>
           <span class="tile-desc">Highly professional, free, and open-source software used in top animation studios.</span>
@@ -345,7 +351,7 @@
       </a>
       <a class="tile" href="https://pbskids.org/" style="--bg:hsl(100 70% 90%);--fg:hsl(100 60% 26%);--accent:hsl(100 65% 52%)" title="Games, videos &amp; activities with favorite characters.">
         <span class="tile-shot" style="background-image:url('shots/pbs-kids.png')"></span>
-        <span class="tile-badge" style="--bbg:hsl(158 65% 52%);--bfg:white;">📚 Learning</span>
+        <span class="tile-badge" style="--bbg:hsl(158 65% 52%);--bfg:black;">📚 Learning</span>
         <span class="tile-body">
           <span class="tile-title">📺 PBS Kids</span>
           <span class="tile-desc">Games, videos &amp; activities with favorite characters.</span>
@@ -353,7 +359,7 @@
       </a>
       <a class="tile" href="https://www.prodigygame.com/" style="--bg:hsl(132 70% 90%);--fg:hsl(132 60% 26%);--accent:hsl(132 65% 52%)" title="Math practice inside an adventure game.">
         <span class="tile-shot" style="background-image:url('shots/prodigy-math.png')"></span>
-        <span class="tile-badge" style="--bbg:hsl(64 65% 52%);--bfg:white;">🔢 Math</span>
+        <span class="tile-badge" style="--bbg:hsl(64 65% 52%);--bfg:black;">🔢 Math</span>
         <span class="tile-body">
           <span class="tile-title">🐉 Prodigy Math</span>
           <span class="tile-desc">Math practice inside an adventure game.</span>
@@ -361,7 +367,7 @@
       </a>
       <a class="tile" href="https://quickdraw.withgoogle.com/" style="--bg:hsl(52 70% 90%);--fg:hsl(52 60% 26%);--accent:hsl(52 65% 52%)" title="Doodle while an AI guesses your drawing.">
         <span class="tile-shot" style="background-image:url('shots/quick-draw.png')"></span>
-        <span class="tile-badge" style="--bbg:hsl(17 65% 52%);--bfg:white;">🎨 Art &amp; Creative Tools</span>
+        <span class="tile-badge" style="--bbg:hsl(17 65% 52%);--bfg:black;">🎨 Art &amp; Creative Tools</span>
         <span class="tile-body">
           <span class="tile-title">✏️ Quick, Draw!</span>
           <span class="tile-desc">Doodle while an AI guesses your drawing.</span>
@@ -369,7 +375,7 @@
       </a>
       <a class="tile" href="https://bittlex-sim.petoi.com/" style="--bg:hsl(81 70% 90%);--fg:hsl(81 60% 26%);--accent:hsl(81 65% 52%)" title="Programmable robot dog simulator">
         <span class="tile-shot" style="background-image:url('shots/robodog-sim.png')"></span>
-        <span class="tile-badge" style="--bbg:hsl(296 65% 52%);--bfg:white;">💻 Coding &amp; Computers</span>
+        <span class="tile-badge" style="--bbg:hsl(296 65% 52%);--bfg:black;">💻 Coding &amp; Computers</span>
         <span class="tile-body">
           <span class="tile-title">🤖 Robodog Sim</span>
           <span class="tile-desc">Programmable robot dog simulator</span>
@@ -377,7 +383,7 @@
       </a>
       <a class="tile" href="https://sciencebob.com/category/experiments/" style="--bg:hsl(265 70% 90%);--fg:hsl(265 60% 26%);--accent:hsl(265 65% 52%)" title="Do-it-yourself science experiments.">
         <span class="tile-shot" style="background-image:url('shots/science-bob.png')"></span>
-        <span class="tile-badge" style="--bbg:hsl(83 65% 52%);--bfg:white;">🌈 Activity Ideas</span>
+        <span class="tile-badge" style="--bbg:hsl(83 65% 52%);--bfg:black;">🌈 Activity Ideas</span>
         <span class="tile-body">
           <span class="tile-title">🧪 Science Bob</span>
           <span class="tile-desc">Do-it-yourself science experiments.</span>
@@ -393,7 +399,7 @@
       </a>
       <a class="tile" href="https://simple.wikipedia.org/" style="--bg:hsl(265 70% 90%);--fg:hsl(265 60% 26%);--accent:hsl(265 65% 52%)" title="Wikipedia in easy-to-read English.">
         <span class="tile-shot" style="background-image:url('shots/simple-wikipedia.png')"></span>
-        <span class="tile-badge" style="--bbg:hsl(158 65% 52%);--bfg:white;">📚 Learning</span>
+        <span class="tile-badge" style="--bbg:hsl(158 65% 52%);--bfg:black;">📚 Learning</span>
         <span class="tile-body">
           <span class="tile-title">💡 Simple Wikipedia</span>
           <span class="tile-desc">Wikipedia in easy-to-read English.</span>
@@ -401,7 +407,7 @@
       </a>
       <a class="tile" href="https://storybird.com/" style="--bg:hsl(94 70% 90%);--fg:hsl(94 60% 26%);--accent:hsl(94 65% 52%)" title="Write &amp; illustrate your own stories.">
         <span class="tile-shot" style="background-image:url('shots/storybird.png')"></span>
-        <span class="tile-badge" style="--bbg:hsl(319 65% 52%);--bfg:white;">✍️ Story &amp; Writing</span>
+        <span class="tile-badge" style="--bbg:hsl(319 65% 52%);--bfg:black;">✍️ Story &amp; Writing</span>
         <span class="tile-body">
           <span class="tile-title">🐦 Storybird</span>
           <span class="tile-desc">Write &amp; illustrate your own stories.</span>
@@ -409,7 +415,7 @@
       </a>
       <a class="tile" href="https://storylineonline.net/" style="--bg:hsl(2 70% 90%);--fg:hsl(2 60% 26%);--accent:hsl(2 65% 52%)" title="Actors read picture books aloud.">
         <span class="tile-shot" style="background-image:url('shots/storyline-online.png')"></span>
-        <span class="tile-badge" style="--bbg:hsl(319 65% 52%);--bfg:white;">✍️ Story &amp; Writing</span>
+        <span class="tile-badge" style="--bbg:hsl(319 65% 52%);--bfg:black;">✍️ Story &amp; Writing</span>
         <span class="tile-body">
           <span class="tile-title">📖 Storyline Online</span>
           <span class="tile-desc">Actors read picture books aloud.</span>
@@ -417,7 +423,7 @@
       </a>
       <a class="tile" href="https://paint.sumo.app/" style="--bg:hsl(106 70% 90%);--fg:hsl(106 60% 26%);--accent:hsl(106 65% 52%)" title="Paint &amp; draw right in the browser.">
         <span class="tile-shot" style="background-image:url('shots/sumo-paint.png')"></span>
-        <span class="tile-badge" style="--bbg:hsl(17 65% 52%);--bfg:white;">🎨 Art &amp; Creative Tools</span>
+        <span class="tile-badge" style="--bbg:hsl(17 65% 52%);--bfg:black;">🎨 Art &amp; Creative Tools</span>
         <span class="tile-body">
           <span class="tile-title">🖌️ Sumo Paint</span>
           <span class="tile-desc">Paint &amp; draw right in the browser.</span>
@@ -425,7 +431,7 @@
       </a>
       <a class="tile" href="https://www.tate.org.uk/kids" style="--bg:hsl(359 70% 90%);--fg:hsl(359 60% 26%);--accent:hsl(359 65% 52%)" title="Make art, play games &amp; explore artists.">
         <span class="tile-shot" style="background-image:url('shots/tate-kids.png')"></span>
-        <span class="tile-badge" style="--bbg:hsl(17 65% 52%);--bfg:white;">🎨 Art &amp; Creative Tools</span>
+        <span class="tile-badge" style="--bbg:hsl(17 65% 52%);--bfg:black;">🎨 Art &amp; Creative Tools</span>
         <span class="tile-body">
           <span class="tile-title">🖼️ Tate Kids</span>
           <span class="tile-desc">Make art, play games &amp; explore artists.</span>
@@ -433,7 +439,7 @@
       </a>
       <a class="tile" href="https://www.typingclub.com/" style="--bg:hsl(237 70% 90%);--fg:hsl(237 60% 26%);--accent:hsl(237 65% 52%)" title="Free, fun lessons to learn touch typing.">
         <span class="tile-shot" style="background-image:url('shots/typingclub.png')"></span>
-        <span class="tile-badge" style="--bbg:hsl(296 65% 52%);--bfg:white;">💻 Coding &amp; Computers</span>
+        <span class="tile-badge" style="--bbg:hsl(296 65% 52%);--bfg:black;">💻 Coding &amp; Computers</span>
         <span class="tile-body">
           <span class="tile-title">⌨️ TypingClub</span>
           <span class="tile-desc">Free, fun lessons to learn touch typing.</span>
@@ -441,7 +447,7 @@
       </a>
       <a class="tile" href="https://www.wikipedia.org/" style="--bg:hsl(63 70% 90%);--fg:hsl(63 60% 26%);--accent:hsl(63 65% 52%)" title="The free encyclopedia — look anything up.">
         <span class="tile-shot" style="background-image:url('shots/wikipedia.png')"></span>
-        <span class="tile-badge" style="--bbg:hsl(158 65% 52%);--bfg:white;">📚 Learning</span>
+        <span class="tile-badge" style="--bbg:hsl(158 65% 52%);--bfg:black;">📚 Learning</span>
         <span class="tile-body">
           <span class="tile-title">🌐 Wikipedia</span>
           <span class="tile-desc">The free encyclopedia — look anything up.</span>
